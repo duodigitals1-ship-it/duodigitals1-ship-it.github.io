@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Duo Digitals – Websites, branding and marketing studio in Pakistan</title>
+<meta name="claude:search" content="Marketing site for Duo Digitals, a two-person digital studio from Pakistan. Visitors browse twelve services, see starting prices in PKR for three tiers, read FAQs and send a project inquiry through WhatsApp. Light, cool-toned design with two overlapping circles as the logo motif. Resembles a small agency or freelancer portfolio.">
+<meta name="description" content="Duo Digitals builds websites, brands and social media for growing businesses. Clear PKR pricing, honest timelines, one team for design, development and marketing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fb;--fg:#12152b;--muted:#585d78;--card:#fff;--line:#dfe2ee;--a:#3a3df0;--b:#ff5c7c;--abg:#e9eaff;color-scheme:light;
+--h:'Bricolage Grotesque','Trebuchet MS',system-ui,sans-serif;--t:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1020;--fg:#eceefb;--muted:#a3a8c6;--card:#171a31;--line:#2a2e4d;--a:#8b8dff;--b:#ff7d96;--abg:#222559;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1020;--fg:#eceefb;--muted:#a3a8c6;--card:#171a31;--line:#2a2e4d;--a:#8b8dff;--b:#ff7d96;--abg:#222559;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+*,*:before,*:after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1.0625rem/1.65 var(--t)}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3{font-family:var(--h);line-height:1.1;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(1.9rem,4.5vw,3rem);font-weight:800;max-width:18ch}
+h3{font-size:1.2rem;font-weight:700}
+p{margin:0}a{color:inherit}
+.w{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+section{padding:clamp(3.5rem,8vw,6rem) 0}
+.lead{color:var(--muted);max-width:56ch;margin-top:1rem}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:1.25rem;height:64px}
+.logo{display:flex;align-items:center;gap:.6rem;font:800 1.2rem var(--h);text-decoration:none}
+.rings{position:relative;width:34px;height:22px;flex:none}
+.rings i{position:absolute;top:0;width:22px;height:22px;border-radius:50%}
+.rings i:first-child{left:0;background:var(--a)}
+.rings i:last-child{right:0;background:var(--b);mix-blend-mode:multiply}
+nav{margin-left:auto;display:flex;gap:1.4rem;font-size:.95rem;font-weight:500}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--fg)}
+.btn{display:inline-block;background:var(--a);color:#fff;font-weight:700;padding:.75rem 1.4rem;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font-size:1rem;font-family:var(--t)}
+.btn.o{background:transparent;color:var(--fg);border:1.5px solid var(--line)}
+:root[data-theme="dark"] .btn,:root:not([data-theme="light"]) .btn{color:#0e1020}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+@media (max-width:760px){nav a:not(.btn){display:none}nav{margin-left:auto}}
+.hero{padding:clamp(3rem,9vw,7rem) 0 4rem;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(2.6rem,8vw,5.6rem);font-weight:800;max-width:15ch}
+.hero .lead{font-size:1.2rem}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.orbs{position:absolute;right:-120px;top:40px;width:560px;height:360px;pointer-events:none;opacity:.9}
+.orbs i{position:absolute;width:300px;height:300px;border-radius:50%}
+.orbs i:first-child{left:0;top:30px;background:var(--a);opacity:.9}
+.orbs i:last-child{left:190px;top:0;background:var(--b);mix-blend-mode:multiply;opacity:.9}
+@media (max-width:760px){.orbs{opacity:.22;right:-200px}}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;margin-top:4rem;padding-top:2rem;border-top:1px solid var(--line)}
+.facts b{display:block;font:800 1.4rem var(--h)}.facts span{color:var(--muted);font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem;margin-top:2.5rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.4rem;display:flex;flex-direction:column;gap:.6rem}
+.card p{color:var(--muted);font-size:.97rem;flex:1}
+.price{font-weight:700;color:var(--a);font-size:.95rem}
+.group{margin:2.5rem 0 -1rem;font:700 1.05rem var(--h);color:var(--muted)}
+.tw{overflow-x:auto;margin-top:2.5rem;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:680px;font-size:.97rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 .95rem var(--h)}th small{display:block;font:400 .8rem var(--t);color:var(--muted)}
+tr.g td{background:var(--abg);font-weight:700;font-family:var(--h)}
+td small{display:block;color:var(--muted);font-size:.82rem}
+td:first-child{font-weight:500}
+tr:last-child td{border-bottom:0}
+.note{color:var(--muted);font-size:.92rem;margin-top:1rem;max-width:70ch}
+.work{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:2.5rem}
+.tile{border-radius:16px;min-height:200px;padding:1.3rem;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.tile:before{content:"";position:absolute;width:140px;height:140px;border-radius:50%;background:rgba(255,255,255,.18);right:-30px;top:-30px}
+.tile h3{font-size:1.15rem}.tile p{font-size:.88rem;opacity:.9}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:2.5rem;counter-reset:s}
+.steps div{border-left:3px solid var(--a);padding:.2rem 0 .2rem 1.1rem;counter-increment:s}
+.steps div:before{content:counter(s);font:800 1.6rem var(--h);color:var(--b)}
+.steps p{color:var(--muted);font-size:.97rem;margin-top:.3rem}
+details{border-bottom:1px solid var(--line);padding:1.1rem 0}
+summary{font:700 1.08rem var(--h);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:1.4rem;line-height:1;color:var(--a);transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:.7rem;max-width:68ch}
+.faq{margin-top:2rem;max-width:820px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+@media (max-width:860px){.two{grid-template-columns:1fr;gap:2rem}}
+form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:1.6rem;display:grid;gap:1rem}
+label{display:grid;gap:.35rem;font-weight:500;font-size:.95rem}
+input,select,textarea{font:inherit;color:var(--fg);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:.75rem .9rem;width:100%}
+#msg{color:var(--muted);font-size:.9rem;min-height:1.2em}
+.contact a.big{display:block;font:700 1.3rem var(--h);margin-top:.7rem;text-decoration:none;color:var(--a);word-break:break-all}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--muted);font-size:.92rem}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+.wa{position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:calc(1rem + env(safe-area-inset-bottom,0px));background:#1fa855;color:#fff;font-weight:700;text-decoration:none;padding:.8rem 1.2rem;border-radius:999px;z-index:50;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{header,.wa,form{display:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<header><div class="w bar">
+<a class="logo" href="#top"><span class="rings"><i></i><i></i></span>Duo Digitals</a>
+<nav><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#work">Concepts</a><a href="#faq">FAQ</a><a class="btn" href="#contact">Get a quote</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="orbs" aria-hidden="true"><i></i><i></i></div>
+<div class="w" style="position:relative">
+<h1>Websites and brands that bring in customers.</h1>
+<p class="lead">Duo Digitals is a two-person studio for design, development and marketing. You get one team, clear prices and a plan you can follow, whether you serve customers in Pakistan or abroad.</p>
+<div class="cta"><a class="btn" href="#contact">Tell us about your project</a><a class="btn o" href="#pricing">See prices</a></div>
+<div class="facts">
+<div><b>12 services</b><span>Websites, branding, content, video, SEO and ads from one studio.</span></div>
+<div><b>Prices upfront</b><span>Starting rates for every service, listed below in PKR.</span></div>
+<div><b>50% to start</b><span>The rest is due on delivery, with revisions agreed in writing.</span></div>
+<div><b>Reply in 24 hours</b><span>Message us on WhatsApp for the fastest answer.</span></div>
+</div></div></section>
+
+<section id="services"><div class="w">
+<h2>What we do for you</h2>
+<p class="lead">Start with one service or combine several. Prices shown are the Basic tier; see the full table below.</p>
+<div id="svc"></div>
+</div></section>
+
+<section id="pricing" style="background:var(--card);border-block:1px solid var(--line)"><div class="w">
+<h2>Pricing that makes sense</h2>
+<p class="lead">Every service has three tiers. Pick the one that fits, or ask us to mix and match.</p>
+<div class="tw"><table><thead><tr><th>Service</th><th>Basic<small>Getting started</small></th><th>Standard<small>Most popular</small></th><th>Premium<small>Full experience</small></th></tr></thead><tbody id="ptb"></tbody></table></div>
+<p class="note">All prices are starting rates in Pakistani rupees (PKR) and depend on scope. Hosting, domains, stock assets and ad spend are separate. International clients are billed in USD at an equivalent rate. Final quotes are confirmed in writing before work begins.</p>
+</div></section>
+
+<section id="work"><div class="w">
+<h2>Concept work</h2>
+<p class="lead">These are self-started brand and web concepts that show how we think. They are not client projects. Real case studies will replace them as we complete them.</p>
+<div class="work" id="wk"></div>
+</div></section>
+
+<section style="background:var(--card);border-block:1px solid var(--line)"><div class="w">
+<h2>How a project runs</h2>
+<div class="steps">
+<div><h3>Discover</h3><p>We ask about your goals, customers and budget, then send a written scope and quote.</p></div>
+<div><h3>Define</h3><p>We agree on the direction, pages or deliverables, and the timeline. You pay 50% to begin.</p></div>
+<div><h3>Create</h3><p>We design and build, sharing progress so feedback comes early rather than at the end.</p></div>
+<div><h3>Launch</h3><p>We deliver final files, hand over access, and suggest what to improve next.</p></div>
+</div></section>
+
+<section><div class="w two">
+<div><h2>Why work with Duo</h2></div>
+<div style="display:grid;gap:1.4rem">
+<div><h3>One team, one plan</h3><p class="lead" style="margin-top:.3rem">Your website, graphics and ads look and sound like the same business.</p></div>
+<div><h3>Plain answers</h3><p class="lead" style="margin-top:.3rem">We tell you what you need and what you can skip, even if that means a smaller project.</p></div>
+<div><h3>Built around your goal</h3><p class="lead" style="margin-top:.3rem">More calls, more orders or more bookings. We choose the work that moves that number.</p></div>
+<div><h3>You own the result</h3><p class="lead" style="margin-top:.3rem">Final files and access are handed over to you once the project is paid in full.</p></div>
+</div></div></section>
+
+<section id="faq" style="background:var(--card);border-block:1px solid var(--line)"><div class="w">
+<h2>Questions, answered</h2>
+<div class="faq">
+<details><summary>How much will my project cost?</summary><p>Use the table above as a guide. A simple business website starts at PKR 25,000, a logo and brand kit at PKR 12,000, and monthly social media management at PKR 15,000. Send us your needs and we will quote exactly.</p></details>
+<details><summary>How long does it take?</summary><p>A Basic website usually takes 1 to 2 weeks, branding 1 to 2 weeks, and a month of social content can start within 3 to 5 days of getting your brand materials.</p></details>
+<details><summary>How do payments work?</summary><p>One-time projects: 50% upfront, 50% on delivery. Monthly services: paid at the start of each month. We accept bank transfer and mobile wallets, and international clients can pay by card or bank transfer.</p></details>
+<details><summary>How many revisions are included?</summary><p>Basic includes 2 rounds, Standard 3 rounds, and Premium 5 rounds. Extra rounds or big direction changes are quoted separately.</p></details>
+<details><summary>Will my website work on mobile?</summary><p>Yes. Every website we build is responsive and tested on phones, tablets and desktop before launch.</p></details>
+<details><summary>Do I own the final files?</summary><p>Yes. After full payment you receive the final files, source designs where relevant, and access to your website and accounts.</p></details>
+<details><summary>Do you work with small businesses and startups?</summary><p>Yes, they are who we work with most. If you are not sure what you need yet, message us with your idea and we will help you scope it.</p></details>
+<details><summary>Can you refresh my existing website or brand?</summary><p>Yes. Tell us what works and what does not. We will review your current site or brand and propose changes before you commit.</p></details>
+</div></div></section>
+
+<section id="contact" class="contact"><div class="w two">
+<div>
+<h2>Let’s talk about your project</h2>
+<p class="lead">Fill in the form and it opens WhatsApp with your message ready to send. Prefer to reach out directly? Use any of these.</p>
+<a class="big" href="https://wa.me/923012914188">WhatsApp +92 301 2914188</a>
+<a class="big" href="tel:+923261334484">Call +92 326 1334484</a>
+<a class="big" href="mailto:duodigitals1@gmail.com">duodigitals1@gmail.com</a>
+</div>
+<form id="f">
+<label>Your name<input id="n" required autocomplete="name"></label>
+<label>Email address<input id="e" type="email" required autocomplete="email"></label>
+<label>What do you need?<select id="s"></select></label>
+<label>Tell us about your project<textarea id="d" rows="4" placeholder="Your business, your goal, and when you need it"></textarea></label>
+<button class="btn" type="submit">Send on WhatsApp</button>
+<p id="msg" role="status"></p>
+</form></div></section>
+</main>
+
+<footer><div class="w"><span>© 2026 Duo Digitals. All rights reserved.</span><span>Your vision, our creativity, real results.</span></div></footer>
+<a class="wa" href="https://wa.me/923012914188" aria-label="Chat on WhatsApp">Chat on WhatsApp</a>
+
+<script>
+const G=[
+["Web and digital",[
+["Web Development","Responsive business websites with contact forms, speed checks and launch support.",[25000,60000,120000],"5 pages / 10 pages / 20+ pages or store"],
+["Web Designing","Page layouts, colors, type and calls to action, ready for development.",[15000,35000,70000],"Home page / 5 pages / full site + style guide"],
+["UI/UX Design","User flows, wireframes and clickable prototypes for sites and apps.",[20000,45000,90000],"5 screens / 15 screens / 30+ screens"],
+["Custom Digital Solutions","Landing pages, automations, simple tools and integrations built to your workflow.",[40000,90000,200000],"Small / medium / large scope"]]],
+["Design and creative",[
+["Graphic Designing","Social posts, flyers, banners, brochures and presentations.",[5000,12000,25000],"10 / 30 / 70 designs"],
+["Branding","Logo, colors, fonts and a brand guide you can hand to any printer or designer.",[12000,30000,65000],"Logo + colors / full kit / kit + templates"],
+["Video Making and Editing","Reels, promos and explainers with subtitles, sound and platform formats.",[6000,15000,35000],"3 / 8 / 15 videos per month"]]],
+["Content and communication",[
+["Content Creation","Ideas, calendars and short-form content for your platforms.",[15000,30000,60000],"per month, 12 / 20 / 30 pieces"],
+["Content Writing","Website copy, blogs, product descriptions and email copy.",[3000,10000,25000],"1 page / 5 pages or posts / 15 pages or posts"]]],
+["Marketing and growth",[
+["Digital Marketing","Campaign plans, ad creative, setup and a monthly performance summary.",[20000,40000,80000],"per month, plus ad spend"],
+["SEO","Keyword research, page optimization and monthly progress reports.",[15000,30000,60000],"per month, 1 / 3 / 6 pages"],
+["Social Media Management","Scheduling, captions, profile upkeep and community replies.",[15000,30000,55000],"per month, 1 / 2 / 3 platforms"]]]];
+const P=n=>"PKR "+n.toLocaleString("en-US");
+let sv="",pt="",op='<option>Something else</option>';
+G.forEach(([g,l])=>{sv+=`<p class="group">${g}</p><div class="grid">`;pt+=`<tr class="g"><td colspan="4">${g}</td></tr>`;
+l.forEach(([n,d,p,u])=>{const us=u.split(" / ");sv+=`<div class="card"><h3>${n}</h3><p>${d}</p><span class="price">From ${P(p[0])}</span></div>`;
+const ex=u.includes(",")?u.split(", ")[1].split(" / "):u.split(" / ");const unit=u.includes(",")?u.split(",")[0]+", ":"";
+pt+=`<tr><td>${n}</td>${p.map((x,i)=>`<td>${P(x)}<small>${unit}${ex[i]||""}</small></td>`).join("")}</tr>`;
+op=`<option>${n}</option>`+op});sv+="</div>"});
+document.getElementById("svc").innerHTML=sv;document.getElementById("ptb").innerHTML=pt;document.getElementById("s").innerHTML=op;
+const W=[["Daybreak Market","Brand identity for a fresh food shop","linear-gradient(135deg,#3a3df0,#6f72ff)"],["Northstar Advisory","Website and UX for a consulting firm","linear-gradient(135deg,#12152b,#3a3df0)"],["Forma Objects","Online store for home goods","linear-gradient(135deg,#ff5c7c,#c2336e)"],["Tempo Wellness","Brand and campaign for a fitness studio","linear-gradient(135deg,#0f8f7a,#3a3df0)"],["Sunday Ritual","Social media graphics for a lifestyle brand","linear-gradient(135deg,#e0572f,#ff5c7c)"],["Stride Studio","Mobile-first landing page","linear-gradient(135deg,#5b2db8,#ff5c7c)"],["Little Lux Goods","Launch visuals for a gift brand","linear-gradient(135deg,#b8801f,#e0572f)"],["Kindred Care","Brand messaging for a clinic","linear-gradient(135deg,#1a6fb8,#0f8f7a)"]];
+document.getElementById("wk").innerHTML=W.map(([t,d,c])=>`<div class="tile" style="background:${c}"><h3>${t}</h3><p>${d}</p></div>`).join("");
+document.getElementById("f").addEventListener("submit",e=>{e.preventDefault();
+const t=`Hi Duo Digitals, I am ${n.value} (${em()}). I need: ${s.value}.\n${d.value}`;
+document.getElementById("msg").textContent="Opening WhatsApp with your message…";
+window.open("https://wa.me/923012914188?text="+encodeURIComponent(t),"_blank")});
+function em(){return document.getElementById("e").value}
+</script>
+</body>
+</html>
